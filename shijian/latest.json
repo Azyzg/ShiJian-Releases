@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "0.39",
-  "apk": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.39/ShiJian-0.39.apk",
-  "size": 20335972,
-  "sha256": "edc55bc92273a2dbd20fea0231f9b9d045664d42dd0d171596b64e37cf71cb5b",
-  "notes": "首次正式签名。旧测试版请从 GitHub 下载 APK，使用系统安装器直接覆盖，勿卸载。若安装失败请保留原应用。"
+  "versionCode": 42,
+  "versionName": "0.42",
+  "apk": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.42/ShiJian-0.42.apk",
+  "size": 20368740,
+  "sha256": "84d477e14efa0666eddc6ae5032f17abd8c43f0c3b4172852f7ecebe39e4356c",
+  "notes": "三日视图展开侧栏时隐藏前一天，收起后恢复三天。默认周视图，单日和三日时间格缩短 20%，精简事项名称，新增时间点表盘和时间直接输入。"
 }
