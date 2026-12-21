@@ -1,1 +1,8 @@
-{"status":"unpublished"}
+{
+  "versionCode": 39,
+  "versionName": "0.39",
+  "apk": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.39/ShiJian-0.39.apk",
+  "size": 20335972,
+  "sha256": "edc55bc92273a2dbd20fea0231f9b9d045664d42dd0d171596b64e37cf71cb5b",
+  "notes": "首次正式签名。旧测试版请从 GitHub 下载 APK，使用系统安装器直接覆盖，勿卸载。若安装失败请保留原应用。"
+}
