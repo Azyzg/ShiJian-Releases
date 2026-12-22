@@ -1,15 +1,21 @@
 {
-  "versionCode": 44,
-  "versionName": "0.44",
-  "apk": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.44/ShiJian-0.44.apk",
-  "size": 20401508,
-  "sha256": "bd2a956a24192b024096cc841d16b0b9a0f536922a0ffdfe38d326c086a042a7",
-  "notes": "手动下载后可切换应用或锁屏，支持静音进度通知、断点续传和回到时笺确认安装。",
+  "versionCode": 45,
+  "versionName": "0.45",
+  "apk": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.45/ShiJian-0.45.apk",
+  "size": 20450660,
+  "sha256": "462f4206a95ffdffbc0a381e5c4abbaa070f40901e05a768b708e79d5b852dc4",
+  "notes": "新增生活预设，以当天安排和自由事项为主。升级后默认进入生活预设，可在我的切回学生预设，保留原有课表与事项。",
   "deltas": {
+    "44": {
+      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.45/ShiJian-0.44-0.45.sjd",
+      "size": 6765590,
+      "sha256": "b24b25b56b0a11fe2eb7f0a21c77989044ddd7e4fef51feccd4964a8d83d677e",
+      "base": "bd2a956a24192b024096cc841d16b0b9a0f536922a0ffdfe38d326c086a042a7"
+    },
     "43": {
-      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.44/ShiJian-0.43-0.44.sjd",
-      "size": 6748186,
-      "sha256": "d4f7260e94ee431ebf753acff5bb6a6c141da565f003623bef244eb6137ad8bb",
+      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.45/ShiJian-0.43-0.45.sjd",
+      "size": 2094322,
+      "sha256": "5749a02ae115897d31417e03b5e8de56ad0eaae81eb24a9ede6b315bb3af39dc",
       "base": "1998809bd029139d6d92a92b73a671294176944d30f453dbacfb491b4a60cac6"
     }
   }
