@@ -1,8 +1,16 @@
 {
-  "versionCode": 43,
-  "versionName": "0.43",
-  "apk": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.43/ShiJian-0.43.apk",
-  "size": 20385124,
-  "sha256": "1998809bd029139d6d92a92b73a671294176944d30f453dbacfb491b4a60cac6",
-  "notes": "加入差分更新。本次仍需完整下载，后续有匹配补丁时优先下载差分包，失败自动回退完整包。"
+  "versionCode": 44,
+  "versionName": "0.44",
+  "apk": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.44/ShiJian-0.44.apk",
+  "size": 20401508,
+  "sha256": "bd2a956a24192b024096cc841d16b0b9a0f536922a0ffdfe38d326c086a042a7",
+  "notes": "手动下载后可切换应用或锁屏，支持静音进度通知、断点续传和回到时笺确认安装。",
+  "deltas": {
+    "43": {
+      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.44/ShiJian-0.43-0.44.sjd",
+      "size": 6748186,
+      "sha256": "d4f7260e94ee431ebf753acff5bb6a6c141da565f003623bef244eb6137ad8bb",
+      "base": "1998809bd029139d6d92a92b73a671294176944d30f453dbacfb491b4a60cac6"
+    }
+  }
 }
