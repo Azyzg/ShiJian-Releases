@@ -1,28 +1,28 @@
 {
-  "versionCode": 47,
-  "versionName": "0.47",
-  "apk": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.47/ShiJian-0.47.apk",
-  "size": 20467044,
-  "sha256": "97cc880f5930f8a43dc45b59ccfac04c1125961002c946fbc363ab78ffcf7d7a",
-  "notes": "生活预设新增单日、三日、周视图，用三餐细色条分隔一天。保留当天安排和自由事项，可点空格新建。",
+  "versionCode": 48,
+  "versionName": "0.48",
+  "apk": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.48/ShiJian-0.48.apk",
+  "size": 20516196,
+  "sha256": "3c35099fbaaf9ebdc3942515a53895b7b1037b1731a2040ec81d7688a5617625",
+  "notes": "生活预设支持调整三餐时间，当天安排移至表格上方，时间格自适应高度。长按当天安排或自由事项拖入时间表，松手确认时间。",
   "deltas": {
+    "47": {
+      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.48/ShiJian-0.47-0.48.sjd",
+      "size": 2116556,
+      "sha256": "591b97300a68bfc36d7385417ba98e1c2147c2abaabe37b2a36f07d9c3f5af3a",
+      "base": "97cc880f5930f8a43dc45b59ccfac04c1125961002c946fbc363ab78ffcf7d7a"
+    },
     "46": {
-      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.47/ShiJian-0.46-0.47.sjd",
-      "size": 6775845,
-      "sha256": "efc16cf55f11bb3cf770bd5925007b45b86045297cb0d084fefbdb87d2825fa6",
+      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.48/ShiJian-0.46-0.48.sjd",
+      "size": 6789601,
+      "sha256": "6a2e3b68a50d89af26c6a5c76249f0b02636560000e4666ad326f701c52daf2f",
       "base": "08021dfcc593d22b580767b08f794703852b917b1bfe40836237b325a0945dbe"
     },
     "45": {
-      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.47/ShiJian-0.45-0.47.sjd",
-      "size": 6774638,
-      "sha256": "f735a51304b4132696526d6dd43543b573a8fb623b4a83ff4c58f85c4da18e76",
+      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.48/ShiJian-0.45-0.48.sjd",
+      "size": 6788370,
+      "sha256": "b37e1df381b1927c7ad13214a269695be34031cb4c353d235b5b29792270c149",
       "base": "462f4206a95ffdffbc0a381e5c4abbaa070f40901e05a768b708e79d5b852dc4"
-    },
-    "44": {
-      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.47/ShiJian-0.44-0.47.sjd",
-      "size": 2104254,
-      "sha256": "eb101d5cf2ec8ac9bf2ad05ef852ee2f637510f2c61731315e4a649c8fed30fb",
-      "base": "bd2a956a24192b024096cc841d16b0b9a0f536922a0ffdfe38d326c086a042a7"
     }
   }
 }
