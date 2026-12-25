@@ -1,28 +1,28 @@
 {
-  "versionCode": 56,
-  "versionName": "0.56",
-  "apk": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.56/ShiJian-0.56.apk",
-  "size": 20712804,
-  "sha256": "65a8503bafe3ebb487249ba26481dfef3a7215202d09cd3223020f9f3300c599",
-  "notes": "我的新增 AI 助手，支持个人 DeepSeek API Key、Flash 低推理单次问答和事项草稿。今日普通事项需逐次勾选分享，草稿需手动核对保存。",
+  "versionCode": 57,
+  "versionName": "0.57",
+  "apk": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.57/ShiJian-0.57.apk",
+  "size": 20729188,
+  "sha256": "18c274abd910775eb862e530e7b150ce9230997c39fc1f554f2afbdb22665d11",
+  "notes": "生活预设新增健康、生活、工作三个可调色区，重要事项使用考试斜纹，时间点左上加黑色短线。时间表盘改为 120°。",
   "deltas": {
+    "56": {
+      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.57/ShiJian-0.56-0.57.sjd",
+      "size": 2196944,
+      "sha256": "b76aa7fa51cde341546896b3b5e5dffe04490b2f505044199ffa934c6776befb",
+      "base": "65a8503bafe3ebb487249ba26481dfef3a7215202d09cd3223020f9f3300c599"
+    },
     "55": {
-      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.56/ShiJian-0.55-0.56.sjd",
-      "size": 2191198,
-      "sha256": "b8a5d78f24344a9487f820c439bf61f8df3a5f0df8ea0a32d1788ed1870afcc0",
+      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.57/ShiJian-0.55-0.57.sjd",
+      "size": 2196937,
+      "sha256": "043a27d86b612193d150b50c0bbc699e4881213dfae636d4bc8ef51f889c5b2d",
       "base": "4d0ef6d4880f206d134601a3f9a104cf80bf31c017ff070fc7cf04cac0dcea85"
     },
     "54": {
-      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.56/ShiJian-0.54-0.56.sjd",
-      "size": 2191201,
-      "sha256": "793013c234b4a4cdd9329a19c0028e9d310886894075842a83a233edf101132c",
+      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.57/ShiJian-0.54-0.57.sjd",
+      "size": 2195728,
+      "sha256": "5b9905468920bd58e072d6a09ea1f089041a883dfd4db7f9fa28b74bc2f48ff9",
       "base": "fde2733f22a3f257d0d9b01fe08b53b79df6b855ec192de118cca8b2054bac52"
-    },
-    "53": {
-      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.56/ShiJian-0.53-0.56.sjd",
-      "size": 2191201,
-      "sha256": "7c9700066697a342d5a944bc5ebb193569be5167e6aba74d798a85a065dbddbb",
-      "base": "e513b3f505094fc27f66f8b5095cea2b51c0a3a1b8e283753ee8b24248592804"
     }
   }
 }
