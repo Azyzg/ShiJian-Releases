@@ -1,28 +1,28 @@
 {
-  "versionCode": 59,
-  "versionName": "0.59",
-  "apk": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.59/ShiJian-0.59.apk",
+  "versionCode": 60,
+  "versionName": "0.60",
+  "apk": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.60/ShiJian-0.60.apk",
   "size": 20761956,
-  "sha256": "339acb70e73505fffebf0de6cece9325bc83227097382fd2691ecf14c9e6e040",
-  "notes": "生活预设默认 07:00 开始、08:00 早餐。周视图隐藏当天安排，三日视图按日分列，日视图缩小安排区并对齐标题和复选框。",
+  "sha256": "78e32266bd42e94e4615618a2fc805bb2624c8a64dd1da867be6f4313f9bbd97",
+  "notes": "生活三日视图移除顶部重复日期，三列安排与时间表对齐，保留各列独立添加按钮。",
   "deltas": {
+    "59": {
+      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.60/ShiJian-0.59-0.60.sjd",
+      "size": 6883451,
+      "sha256": "9c877f2d0fa5e79e719f20175ad1ef25e54655bb9ee620b3690a16cb13d9d92d",
+      "base": "339acb70e73505fffebf0de6cece9325bc83227097382fd2691ecf14c9e6e040"
+    },
     "58": {
-      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.59/ShiJian-0.58-0.59.sjd",
-      "size": 2209334,
-      "sha256": "07925359423e2ebe8bcb47f2c63d8ae4b98111ea9f790977d891a93725d0345a",
+      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.60/ShiJian-0.58-0.60.sjd",
+      "size": 6883453,
+      "sha256": "890c6877b11f333a6b03ed4ea385611cb97c11229c2d00d6efcbadb7c5200eb3",
       "base": "f7826a75c82745cf387a677873e943aaf7b8daf9c508ef0af21ca9e54227b93a"
     },
     "57": {
-      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.59/ShiJian-0.57-0.59.sjd",
-      "size": 2209330,
-      "sha256": "7d8222401cca53add638391c9421859c87f7f917ea03ec3fb229ed46c7dbf0dc",
+      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.60/ShiJian-0.57-0.60.sjd",
+      "size": 6883451,
+      "sha256": "6f1839c361048a7b4d0cde99916f6f2fe9509474cf59c175bbeb586e11fb7d1c",
       "base": "18c274abd910775eb862e530e7b150ce9230997c39fc1f554f2afbdb22665d11"
-    },
-    "56": {
-      "url": "https://github.com/Azyzg/ShiJian-Releases/releases/download/v0.59/ShiJian-0.56-0.59.sjd",
-      "size": 2210539,
-      "sha256": "b9d8464751c72fba90cc148312eb45ab5555e85427d463491221ccc379b173bf",
-      "base": "65a8503bafe3ebb487249ba26481dfef3a7215202d09cd3223020f9f3300c599"
     }
   }
 }
